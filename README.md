@@ -1,0 +1,2 @@
+# Rozproszone_systemy_baz_danych_SQL
+SQL_Zapytania
